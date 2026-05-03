@@ -1,0 +1,37 @@
+{
+  "random_seed": 42,
+  "min_text_length": 15,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "class_weights": {
+    "students": {
+      "0": 0.5626,
+      "1": 4.4939
+    },
+    "reddit": {
+      "0": 2.6988,
+      "1": 0.6137
+    },
+    "combined": {
+      "0": 0.85,
+      "1": 1.2142
+    }
+  },
+  "files": {
+    "students_train": "/home/skdev/workfolder/Dissertation/dataset/processed/students_train.csv",
+    "students_val": "/home/skdev/workfolder/Dissertation/dataset/processed/students_val.csv",
+    "students_test": "/home/skdev/workfolder/Dissertation/dataset/processed/students_test.csv",
+    "students_full": "/home/skdev/workfolder/Dissertation/dataset/processed/students_preprocessed.csv",
+    "reddit_train": "/home/skdev/workfolder/Dissertation/dataset/processed/reddit_train.csv",
+    "reddit_val": "/home/skdev/workfolder/Dissertation/dataset/processed/reddit_val.csv",
+    "reddit_test": "/home/skdev/workfolder/Dissertation/dataset/processed/reddit_test.csv",
+    "reddit_full": "/home/skdev/workfolder/Dissertation/dataset/processed/reddit_preprocessed.csv",
+    "combined_train": "/home/skdev/workfolder/Dissertation/dataset/processed/combined_train.csv",
+    "combined_val": "/home/skdev/workfolder/Dissertation/dataset/processed/combined_val.csv",
+    "combined_test": "/home/skdev/workfolder/Dissertation/dataset/processed/combined_test.csv",
+    "combined_full": "/home/skdev/workfolder/Dissertation/dataset/processed/combined_preprocessed.csv"
+  }
+}

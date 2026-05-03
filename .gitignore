@@ -1,0 +1,5 @@
+docs/
+.env
+results/
+env
+make_report.sh

@@ -1,0 +1,38 @@
+# Core numerical & data handling
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+
+# Traditional ML (Logistic Regression, metrics, etc.)
+scikit-learn>=1.3
+
+# Deep learning (for LSTM and potentially other neural models)
+torch>=2.1
+torchvision>=0.16
+torchaudio>=2.1
+
+# Transformers (BERT and related models)
+transformers>=4.36
+accelerate>=0.25
+
+# Visualization / analysis
+matplotlib>=3.8
+seaborn>=0.13
+
+# Explainability
+lime>=0.2
+shap>=0.43
+
+# Notebook & tooling
+jupyterlab>=4.0
+ipykernel>=6.26
+
+# Utility for HTTP downloads in notebooks/scripts
+requests>=2.31
+
+# Kaggle dataset helper
+kagglehub>=0.2
+
+# Excel support (for .xlsx -> .csv conversion)
+openpyxl>=3.1
+
